@@ -1,0 +1,16 @@
+# 02 – How many tools does each institution contribute?
+
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX m4i:  <http://w3id.org/nfdi4ing/metadata4ing#>
+PREFIX dpv:  <https://w3id.org/dpv#>
+PREFIX dblp: <https://dblp.org/rdf/schema#>
+
+SELECT ?institution ?ror (COUNT(DISTINCT ?device) AS ?tools)
+WHERE {
+  ?device rdf:type m4i:Tool ;
+          dblp:affiliationInstitution ?inst .
+  OPTIONAL { ?inst dpv:hasName ?institution . }
+  OPTIONAL { ?inst m4i:hasRorId ?ror . }
+}
+GROUP BY ?institution ?ror
+ORDER BY DESC(?tools)

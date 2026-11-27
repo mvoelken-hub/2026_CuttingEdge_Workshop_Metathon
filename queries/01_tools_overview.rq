@@ -1,0 +1,30 @@
+# 01 – Overview of all tools (m4i:Tool) with developer, purpose and institution
+# Works on metadata created with shapes/Workshop_SHACL_Example.ttl
+
+PREFIX rdf:     <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs:    <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX m4i:     <http://w3id.org/nfdi4ing/metadata4ing#>
+PREFIX schema:  <https://schema.org/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX sto:     <https://w3id.org/i40/sto#>
+PREFIX dpv:     <https://w3id.org/dpv#>
+PREFIX dblp:    <https://dblp.org/rdf/schema#>
+
+SELECT DISTINCT
+  ?device ?name ?serialNumber ?manufacturer ?description ?developer ?purpose ?institution ?institutionROR
+WHERE {
+  ?device rdf:type m4i:Tool .
+
+  OPTIONAL { ?device rdfs:label ?name . }
+  OPTIONAL { ?device schema:serialNumber ?serialNumber . }
+  OPTIONAL { ?device schema:manufacturer ?manufacturer . }
+  OPTIONAL { ?device dcterms:description ?description . }
+  OPTIONAL { ?device sto:hasDeveloper ?developer . }
+  OPTIONAL { ?device dpv:hasPurpose ?purpose . }
+  OPTIONAL {
+    ?device dblp:affiliationInstitution ?inst .
+    OPTIONAL { ?inst dpv:hasName ?institution . }
+    OPTIONAL { ?inst m4i:hasRorId ?institutionROR . }
+  }
+}
+ORDER BY ?name

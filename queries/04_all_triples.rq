@@ -1,0 +1,7 @@
+# 04 – Show everything: all triples in the file (good first look at unknown data)
+
+SELECT ?subject ?predicate ?object
+WHERE {
+  ?subject ?predicate ?object .
+}
+LIMIT 200

@@ -1,0 +1,32 @@
+@prefix dash: <http://datashapes.org/dash#>.
+@prefix dcat: <http://www.w3.org/ns/dcat#>.
+@prefix dcmitype: <http://purl.org/dc/dcmitype/>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix foaf: <http://xmlns.com/foaf/0.1/>.
+@prefix owl: <http://www.w3.org/2002/07/owl#>.
+@prefix prov: <http://www.w3.org/ns/prov#>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix sh: <http://www.w3.org/ns/shacl#>.
+@prefix skos: <http://www.w3.org/2004/02/skos/core#>.
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#>.
+@prefix aps: <https://w3id.org/nfdi4ing/profiles/>.
+@prefix prefix: <http://qudt.org/vocab/prefix/>.
+@prefix qkdv: <http://qudt.org/vocab/dimensionvector/>.
+@prefix quantitykind: <http://qudt.org/vocab/quantitykind/>.
+@prefix qudt: <http://qudt.org/schema/qudt/>.
+@prefix si-unit: <https://si-digital-framework.org/SI/units/>.
+@prefix sou: <http://qudt.org/vocab/sou/>.
+@prefix unit: <http://qudt.org/vocab/unit/>.
+@prefix vaem: <http://www.linkedmodel.org/schema/vaem#>.
+@prefix voag: <http://voag.linkedmodel.org/schema/voag#>.
+
+_:c2d34dfc-9d41-47db-8d6e-0e070d4e110e rdfs:label "Testing tool MK2";
+    dcterms:description "Tool for testing catalyst concentration in a flow reactor";
+    a <http://w3id.org/nfdi4ing/metadata4ing#Tool>;
+    <https://dblp.org/rdf/schema#affiliationInstitution> _:178dcbb6-697a-4e4d-8317-6d7ab416f4d3;
+    <https://w3id.org/i40/sto#hasDeveloper> "Marc Völkenrath"^^xsd:Name, "Alexander Sommer-Behr"^^xsd:Name;
+    <https://w3id.org/dpv#hasPurpose> "Direct sampling of catalyst concentration during reactions";
+    dcterms:conformsTo aps:893922fd-dc23-474f-a64f-78e75679b6fa.
+_:178dcbb6-697a-4e4d-8317-6d7ab416f4d3 <http://w3id.org/nfdi4ing/metadata4ing#hasRorId> "https://ror.org/01k97gp34"^^xsd:anyURI;
+    <https://w3id.org/dpv#hasName> "TU Dortmund".

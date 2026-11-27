@@ -1,0 +1,31 @@
+# 05 – Bonus track: catalytic reaction experiments
+# Works on metadata created with shapes/CoreMeta4Cat-based_shape.ttl
+
+PREFIX rdfs:    <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX cm:      <https://w3id.org/nfdi4cat/coremeta4cat/>
+PREFIX voc4cat: <https://w3id.org/nfdi4cat/voc4cat_>
+PREFIX ex:      <https://example.org/coremeta4cat-demo/>
+
+SELECT ?title ?catalyst ?quantity ?reaction ?catalysisType ?temperature ?pressure ?feed
+WHERE {
+  ?exp a ex:CatalyticReactionExperiment .
+  OPTIONAL { ?exp dcterms:title ?title . }
+  OPTIONAL {
+    ?exp ex:hasCatalyst ?cat .
+    OPTIONAL { ?cat rdfs:label ?catalyst . }
+    OPTIONAL { ?cat cm:catalyst_quantity ?quantity . }
+  }
+  OPTIONAL {
+    ?exp ex:hasReaction ?rx .
+    OPTIONAL { ?rx voc4cat:0007009 ?reaction . }
+    OPTIONAL { ?rx voc4cat:0007014 ?catalysisType . }
+  }
+  OPTIONAL {
+    ?exp ex:hasConditions ?cond .
+    OPTIONAL { ?cond voc4cat:0007032 ?temperature . }
+    OPTIONAL { ?cond voc4cat:0000118 ?pressure . }
+    OPTIONAL { ?cond cm:feed_composition_range ?feed . }
+  }
+}
+ORDER BY ?title

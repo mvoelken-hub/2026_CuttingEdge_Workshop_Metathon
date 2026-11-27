@@ -1,0 +1,62 @@
+@prefix dash: <http://datashapes.org/dash#> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcmitype: <http://purl.org/dc/dcmitype/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix aps: <https://w3id.org/nfdi4ing/profiles/> .
+
+aps:893922fd-dc23-474f-a64f-78e75679b6fa a sh:NodeShape ;
+  sh:closed false ;
+  owl:imports aps:2e2a4ef8-564a-46ed-bdf6-20d2f88fd40f ;
+  owl:imports <https://w3id.org/nfdi4ing/profiles/93b01712-3268-4413-9903-3037e96f1a29/> ;
+  sh:node <https://w3id.org/nfdi4ing/profiles/93b01712-3268-4413-9903-3037e96f1a29/> ;
+  sh:property [
+    sh:path <https://dblp.org/rdf/schema#affiliationInstitution> ;
+    sh:name "has Institution" ;
+    sh:description "Institution where the tool is from" ;
+    sh:node aps:2e2a4ef8-564a-46ed-bdf6-20d2f88fd40f ;
+    sh:order 0
+  ] ;
+  sh:property [
+    sh:path <https://w3id.org/i40/sto#hasDeveloper> ;
+    sh:name "has Developer" ;
+    sh:description "Who developed this?" ;
+    sh:datatype xsd:Name ;
+    sh:maxCount 3 ;
+    sh:order 1
+  ] ;
+  sh:property [
+    sh:path <https://w3id.org/dpv#hasPurpose> ;
+    sh:name "has Purpose" ;
+    sh:description "The purpose of the thingy" ;
+    sh:datatype xsd:string ;
+    sh:maxCount 1 ;
+    sh:order 2
+  ] .
+
+aps:2e2a4ef8-564a-46ed-bdf6-20d2f88fd40f a sh:NodeShape ;
+  dcterms:title "has Institution" ;
+  sh:closed false ;
+  sh:property [
+    sh:path <http://w3id.org/nfdi4ing/metadata4ing#hasRorId> ;
+    sh:name "hasROR" ;
+    sh:description "The ROR of the institution the tool is located at" ;
+    sh:datatype xsd:anyURI ;
+    sh:maxCount 1 ;
+    sh:order 0
+  ] ;
+  sh:property [
+    sh:path <https://w3id.org/dpv#hasName> ;
+    sh:name "has name" ;
+    sh:description "Name of the institution" ;
+    sh:datatype xsd:string ;
+    sh:maxCount 1 ;
+    sh:order 1
+  ] .
