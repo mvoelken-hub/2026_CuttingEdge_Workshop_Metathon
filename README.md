@@ -24,7 +24,6 @@ No installation is needed. Everything in this repository is meant to be opened, 
 - [Step 2 – Create your metadata](#step-2--create-your-metadata-shacl-form)
 - [Step 3 – Upload to Demo-Repo4Cat](#step-3--upload-to-demo-repo4cat)
 - [Step 4 – Query in SemMan4Cat](#step-4--visualize-and-query-semman4cat)
-- [Bonus track: CoreMeta4Cat](#bonus-track-coremeta4cat-catalysis)
 - [Repository contents](#repository-contents)
 - [Troubleshooting](#troubleshooting)
 - [Glossary](#glossary)
@@ -142,7 +141,6 @@ The following example files are provided:
    | [`02_tools_per_institution.rq`](queries/02_tools_per_institution.rq) | How many tools does each institution contribute? |
    | [`03_developers.rq`](queries/03_developers.rq) | Who developed which tool? |
    | [`04_all_triples.rq`](queries/04_all_triples.rq) | What is in this file at all? (raw triples) |
-   | [`05_coremeta4cat_experiments.rq`](queries/05_coremeta4cat_experiments.rq) | Bonus track: catalytic reaction experiments |
 
 5. Try changing a query: add a `FILTER(CONTAINS(LCASE(?purpose), "catalyst"))` line inside the `WHERE { … }` block of query 01, or query another participant's file.
 
@@ -155,7 +153,6 @@ The following example files are provided:
 ├── README.md                              this guide
 ├── shapes/
 │   ├── Workshop_SHACL_Example.ttl         Step 1 solution: M4I Tool profile + developer, purpose, institution
-│   └── CoreMeta4Cat-based_shape.ttl       bonus: catalytic reaction experiment profile
 ├── examples/
 │   └── example_tool_metadata.ttl          example output of Step 2 (a tool described with the shape above)
 └── queries/
@@ -163,7 +160,6 @@ The following example files are provided:
     ├── 02_tools_per_institution.rq
     ├── 03_developers.rq
     ├── 04_all_triples.rq
-    └── 05_coremeta4cat_experiments.rq
 ```
 
 ## Troubleshooting
