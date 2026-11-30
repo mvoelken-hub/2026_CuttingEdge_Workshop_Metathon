@@ -79,7 +79,7 @@ The following example files are provided:
    This profile is the base and already contains fields such as name, description, serial number and manufacturer.
 3. Create a new profile that builds on the Tool profile and add the following fields:
 
-   | Field name | Property (path) | Value type | Max. count |
+   | Field name | IRI | Value type | Max. count |
    |---|---|---|---|
    | has Developer | `https://w3id.org/i40/sto#hasDeveloper` | `xsd:Name` | 3 |
    | has Purpose | `https://w3id.org/dpv#hasPurpose` | `xsd:string` | 1 |
@@ -87,7 +87,7 @@ The following example files are provided:
 
    The nested **Institution** shape gets two fields:
 
-   | Field name | Property (path) | Value type | Max. count |
+   | Field name | IRI | Value type | Max. count |
    |---|---|---|---|
    | hasROR | `http://w3id.org/nfdi4ing/metadata4ing#hasRorId` | `xsd:anyURI` | 1 |
    | has name | `https://w3id.org/dpv#hasName` | `xsd:string` | 1 |
