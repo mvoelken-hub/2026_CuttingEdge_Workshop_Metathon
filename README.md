@@ -19,7 +19,7 @@ No installation is needed. Everything in this repository is meant to be opened, 
 
 - [Before the workshop](#before-the-workshop)
 - [Agenda](#agenda)
-- [Step 0 – Example files](#step-0--get-the-files)
+- [Step 0 – Example files](#step-0--example-files)
 - [Step 1 – Extend a SHACL shape](#step-1--extend-a-shacl-shape-shacl-editor)
 - [Step 2 – Create your metadata](#step-2--create-your-metadata-shacl-form)
 - [Step 3 – Upload to Demo-Repo4Cat](#step-3--upload-to-demo-repo4cat)
