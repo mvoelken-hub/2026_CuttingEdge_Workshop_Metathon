@@ -148,14 +148,6 @@ The following example files are provided:
 
 ---
 
-## Bonus track: CoreMeta4Cat (catalysis)
-
-If you are done early or come from catalysis, repeat Steps 2–4 with [`shapes/CoreMeta4Cat-based_shape.ttl`](shapes/CoreMeta4Cat-based_shape.ttl).
-It is a simplified demo profile inspired by the CoreMeta4Cat application profile for catalytic reaction experiments. It describes the catalyst, the reaction (with Voc4Cat terms) and the reaction conditions as linked, nested shapes.
-Query the result with [`05_coremeta4cat_experiments.rq`](queries/05_coremeta4cat_experiments.rq).
-
----
-
 ## Repository contents
 
 ```
