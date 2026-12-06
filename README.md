@@ -51,12 +51,12 @@ Prior knowledge of RDF or SHACL is helpful but not required. The introduction co
 
 | Time | Part | Tool |
 |---|---|---|
-| 5 min | Introduction: RDF, SHACL, ontologies, knowledge graphs, SPARQL |  |
+| 15 min | Introduction: RDF, SHACL, ontologies, knowledge graphs, SPARQL |  |
 | 10 min | [**Step 1:**](#step-1--extend-a-shacl-shape-shacl-editor) Add your own fields to a SHACL shape | SHACL Editor |
 | 10 min | [**Step 2:**](#step-2--create-your-metadata-shacl-form) Create a metadata file from the shape | SHACL Form |
 | 10 min | [**Step 3:**](#step-3--upload-to-demo-repo4cat) Upload the metadata to the demo repository | Demo-Repo4Cat |
 | 10 min | [**Step 4:**](#step-4--visualize-and-query-semman4cat) Visualize and query everyone's data | SemMan4Cat |
-| 15 min | Wrap-up, overview of NFDI4Cat and NFDI4ING tools, discussion | |
+| 5 min | Wrap-up, overview of NFDI4Cat and NFDI4ING tools, discussion | |
 
 ---
 
