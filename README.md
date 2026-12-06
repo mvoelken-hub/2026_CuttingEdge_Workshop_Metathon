@@ -213,9 +213,8 @@ The workshop uses four tools. These are the related services from both consortia
 - Alexander Sommer-Behr (TU Dortmund), moderator for NFDI4Cat
 - Marc Völkenrath (TU Dortmund)
 - Arjun Neyyathala (Karlsruhe Institute of Technology)
-- Nadiia Huskova, Yuliia Dikova (University of Stuttgart, HLRS)
-- Michael Liebau (Leipzig University)
-- Mohammad Khatamirad (TU Berlin)
-- Marc Fuhrmans, Dominik Demuth (TU Darmstadt, ULB)
+- Nadiia Huskova (University of Stuttgart, HLRS)
+- Yuliia Dikova (University of Stuttgart, HLRS)
+- Marc Fuhrmans (TU Darmstadt, ULB)
 - Dorothea Iglezakis (University of Stuttgart, UB)
 - Felix Engel (TIB Hannover)
